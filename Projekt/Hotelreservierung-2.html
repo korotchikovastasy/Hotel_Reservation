@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hotelreservierung</title>
+     <link rel="stylesheet" href="style.csshotel1.css">
+</head>
+
+<body>
+<main class="hero">
+ <img src="hotel.jpg" alt="" class="hero-bg">
+
+      <div class="container">
+        <h1>Personendaten <span>Bitte ausfüllen</span></h1>
+
+        <div class="search-card">
+
+            <!-- Textfelder -->
+            <div class="field">
+                <label>Vorname*</label>
+                <input type="text" id="vorname" required>
+            </div>
+
+            <div class="field">
+                <label>Nachname*</label>
+                <input type="text" id="nachname" required>
+            </div>
+
+            <div class="field">
+                <label>Geburtsort</label>
+                <input type="text" id="geburtsort">
+            </div>
+
+            <div class="field">
+                <label>Staatsangehörigkeit*</label>
+                <input type="text" id="staat" required>
+            </div>
+
+            <div class="field">
+                <label>Straße</label>
+                <input type="text" id="strasse">
+            </div>
+
+            <div class="field">
+                <label>Hausnummer</label>
+                <input type="text" id="hausnummer">
+            </div>
+
+            <div class="field">
+                <label>PLZ</label>
+                <input type="text" id="plz">
+            </div>
+
+            <div class="field">
+                <label>Stadt</label>
+                <input type="text" id="stadt">
+            </div>
+
+            <div class="field">
+                <label>Land</label>
+                <input type="text" id="land">
+            </div>
+
+            <div class="field">
+                <label>Beruf</label>
+                <input type="text" id="beruf">
+            </div>
+
+          
+            <div class="field">
+                <label>Telefonnummer*</label>
+                <input type="tel" id="telefon" maxlength="12" required>
+            </div>
+
+           
+            <div class="field">
+                <label>E-Mail*</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <!-- Radiogruppe -->
+            <div class="field">
+                <label>Geschlecht</label>
+                <label><input type="radio" name="gender" value="Männlich"> Männlich</label>
+                <label><input type="radio" name="gender" value="Weiblich"> Weiblich</label>
+            </div>
+
+            <div class="field">
+                <label>Reisegrund</label>
+                <label><input type="radio" name="reason" value="Privat"> Privat</label>
+                <label><input type="radio" name="reason" value="Geschäftlich"> Geschäftlich</label>
+            </div>
+
+            <!-- Checkboxen -->
+            <div class="field">
+                <label><input type="checkbox" id="newsletter"> Newsletter abonnieren</label><br>
+                <label><input type="checkbox" id="agb" required> AGB akzeptieren*</label>
+            </div>
+
+            <!-- Range -->
+            <div class="field">
+                <label>Bewertung Ihres bisherigen Hotel-Erlebnisses</label>
+    <input type="range" id="range" name="Bewertung" min="0" max="10" oninput="rangeValue.value = this.value">
+    <output id="rangeValue">5</output>
+    </div>
+
+        
+
+            <!-- Textarea -->
+            <div class="field">
+                <label>Kommentar</label>
+                <textarea id="kommentar" rows="4" style="width:100%; border:1px solid gray; border-radius:6px;"></textarea>
+            </div>
+
+          <button type="button" class="weiter" onclick="goToPayment()">
+    <span>Weiter</span>
+</button>
+
+
+            <br><br>
+
+            <button class="weiter" style="background:#ccc;" onclick="goBack()">
+                <span>Zurück</span>
+            </button>
+
+        </div>
+    </div>
+ </main>
+<footer id="kontakt">
+                        <p>© 2026 Hotel</p>
+                    </footer>
+                    <script src="Hotelreservierung.js"></script>
+</body>
+</html>

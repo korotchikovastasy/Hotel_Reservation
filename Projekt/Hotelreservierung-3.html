@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahlungsdetails – Hotel Reservierung</title>
+    <link rel="stylesheet" href="style.csshotel1.css">
+</head>
+
+<body>
+
+    <main class="hero">
+        <img src="hotel.jpg" alt="" class="hero-bg">
+
+
+        <div class="container">
+            <h1>Zahlungsdetails <span>Bitte auswählen</span></h1>
+
+            <div class="search-card">
+
+                <!-- Zahlungsart -->
+                <div class="field">
+                    <label>Zahlungsart*</label>
+                    <label><input type="radio" name="zahlart" value="Kreditkarte"> Kreditkarte</label><br>
+                    <label><input type="radio" name="zahlart" value="PayPal"> PayPal</label>
+                </div>
+
+                <!-- Kartentyp -->
+                <div class="field">
+                    <label>Kartentyp / Bank*</label>
+                    <select id="kartentyp" required>
+                        <option value="">Bitte wählen</option>
+                        <option value="Visa">Visa</option>
+                        <option value="Mastercard">Mastercard</option>
+                        <option value="American Express">American Express</option>
+                        <option value="Sparkasse">Sparkasse</option>
+                        <option value="Volksbank">Volksbank</option>
+                        <option value="Deutsche Bank">Deutsche Bank</option>
+                    </select>
+                </div>
+
+                <!-- Kartennummer -->
+                <div class="field">
+                    <label>Kontoinhaber*</label>
+                    <input type="text" id="kontoinhaber" required>
+                </div>
+
+                <div class="field">
+                    <label>Kartennummer*</label>
+                    <input type="text" id="kartennummer" placeholder="XXXX XXXX XXXX XXXX" maxlength="16" required>
+                </div>
+                <div class="field">
+                    <label>Ablaufdatum (MM/JJ)*</label>
+                    <input type="month" id="ablaufdatum" required>
+                </div>
+<button type="button" class="weiter" onclick="goToSummary()">
+    <span>Weiter</span>
+</button>
+
+
+                <br><br>
+
+                <button class="weiter" style="background:#ccc;" onclick="goBack()">
+                    <span>Zurück</span>
+                </button>
+
+            </div>
+        </div>
+    </main>
+    <footer id="kontakt">
+        <p>© 2026 Hotel</p>
+    </footer>
+    <script src="Hotelreservierung.js"></script>
+</body>
+
+</html>

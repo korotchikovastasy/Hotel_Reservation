@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hotelreservierung</title>
+    <link rel="stylesheet" href="style.csshotel1.css">
+</head>
+
+<body>
+    <main class="hero">
+        <img src="hotel-2.jpg" alt="" class="hero-bg">
+
+        <div class="container">
+            <h1>Hotels schnell und einfach buchen</h1>
+            <form action="/submit-data" method="POST">
+                <section class="search-card">
+                    <div class="field">
+                        <label for="ziel">Reiseziel</label>
+                        <input type="text" id="ziel" placeholder="Wohin geht´s?">
+                    </div>
+
+
+                    <div class="row">
+                        <div class="field">
+                            <label for="Anreise">Anreise</label>
+                            <input type="date" id="Anreise" name="Anreise">
+                        </div>
+
+                        <div class="nights" aria-live="polite">
+                            🌙<br>
+                            <span id="nightsCount">1 Nacht</span>
+                        </div>
+
+                        <div class="field">
+                            <label for="Abreise">Abreise</label>
+                            <input type="date" id="Abreise" name="Abreise">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="zeit">Anreisezeit</label>
+                        <input type="time" id="zeit" name="zeit"><br>
+                    </div>
+
+                    <strong>Personen und Zimmer:</strong><br>
+                    <label for="Erwachsene">Erwachsene</label>
+                    <input type="number" id="erwachsene" name="anzahl" min="1" max="10"><br>
+                    <label for="Erwachsene">Kinder</label>
+                    <input type="number" id="kinder" name="anzahl" min="1" max="10"><br>
+
+                    <label for="roomType">Zimmertyp</label>
+                    <select id="roomType">
+                        <option value="">Bitte wählen</option>
+                        <option value="80" data-name="Einzelzimmer">Einzelzimmer - 80 €</option>
+                        <option value="120" data-name="Doppelzimmer">Doppelzimmer - 120 €</option>
+                        <option value="180" data-name="Familienzimmer">Familienzimmer - 180 €</option>
+                    </select>
+
+                    <label for="roomCount">Anzahl Zimmer</label>
+                    <input type="number" id="roomCount" min="1" max="5" value="1">
+
+
+                    <strong>Frühstück:</strong><br>
+
+                    <label>
+                        <input type="checkbox" id="breakfastAdults">
+                        Erwachsene (13 €)
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" id="breakfastChildren">
+                        Kinder (8 €)
+                    </label>
+
+                    <button type="button" class="weiter" onclick="goFromPage1()">
+                        <span>Weiter</span>
+                    </button>
+
+
+
+
+                </section>
+            </form>
+        </div>
+    </main>
+    <footer id="kontakt">
+        <p>© 2026 Hotel</p>
+    </footer>
+    <script src="Hotelreservierung.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zusammenfassung – Hotel Reservierung</title>
+    <link rel="stylesheet" href="style.csshotel1.css">
+</head>
+<body>
+
+<main class="hero">
+ <img src="hotel.jpg" alt="" class="hero-bg">
+
+    <div class="container">
+        <h1>Zusammenfassung <span>Ihre Reservierung</span></h1>
+
+        <div class="search-card">
+
+            <h3>Reisedaten</h3>
+            <p><strong>Reiseziel:</strong> <span id="sum_ziel"></span></p>
+            <p><strong>Anreise:</strong> <span id="sum_Anreise"></span></p>
+            <p><strong>Anreisezeit:</strong> <span id="sum_zeit"></span></p>
+            <p><strong>Abreise:</strong> <span id="sum_Abreise"></span></p>
+            <p><strong>Nächte:</strong> <span id="sum_naechte"></span></p>
+
+            <br>
+
+            <h3>Personen & Zimmer</h3>
+            <p><strong>Erwachsene:</strong> <span id="sum_erwachsene"></span></p>
+            <p><strong>Kinder:</strong> <span id="sum_kinder"></span></p>
+            <p><strong>Zimmer:</strong> <span id="sum_roomType"></span></p>
+             <p><strong>Frühstück:</strong> <span id="sum_breakfastAdults"></span></p>
+              <p><strong>Frühstück für Kinder:</strong> <span id="sum_breakfastChildren"></span></p>
+
+            <br>
+
+            <h3>Personendaten</h3>
+            <p><strong>Vorname:</strong> <span id="sum_vorname"></span></p>
+            <p><strong>Nachname:</strong> <span id="sum_nachname"></span></p>
+            <p><strong>Geburtsort:</strong> <span id="sum_geburtsort"></span></p>
+            <p><strong>Staatsangehörigkeit:</strong> <span id="sum_staat"></span></p>
+            <p><strong>Straße:</strong> <span id="sum_strasse"></span></p>
+            <p><strong>Hausnummer:</strong> <span id="sum_hausnummer"></span></p>
+            <p><strong>PLZ:</strong> <span id="sum_plz"></span></p>
+            <p><strong>Stadt:</strong> <span id="sum_stadt"></span></p>
+            <p><strong>Land:</strong> <span id="sum_land"></span></p>
+            <p><strong>Beruf:</strong> <span id="sum_beruf"></span></p>
+            <p><strong>Telefon:</strong> <span id="sum_telefon"></span></p>
+            <p><strong>E-Mail:</strong> <span id="sum_email"></span></p>
+            <p><strong>Geschlecht:</strong> <span id="sum_gender"></span></p>
+            <p><strong>Reisegrund:</strong> <span id="sum_reason"></span></p>
+            <p><strong>Newsletter:</strong> <span id="sum_newsletter"></span></p>
+            <p><strong>AGB:</strong> <span id="sum_agb"></span></p>
+            <p><strong>Bewertung:</strong> <span id="sum_range"></span>/10</p>
+            <p><strong>Kommentar:</strong> <span id="sum_kommentar"></span></p>
+
+            <br>
+
+            <h3>Zahlungsdetails</h3>
+            <p><strong>Zahlungsart:</strong> <span id="sum_zahlart"></span></p>
+            <p><strong>Kartentyp:</strong> <span id="sum_kartentyp"></span></p>
+            <p><strong>Kartennummer:</strong> <span id="sum_kartennummer"></span></p>
+            <p><strong>Ablaufdatum:</strong> <span id="sum_ablaufdatum"></span></p>
+
+            <br><hr><br>
+
+            <h2 style="text-align:center;">Gesamtpreis: <span id="sum_preis" style="color:#f58220;"></span> €</h2>
+
+            <br>
+
+            <button class="weiter" style="background:#ccc;" onclick="goBack()">
+                <span>Zurück</span>
+            </button>
+
+        </div>
+    </div>
+</main>
+<footer id="kontakt">
+                        <p>© 2026 Hotel</p>
+                    </footer>
+                    <script src="Hotelreservierung.js"></script>
+</body>
+</html>
